@@ -32,7 +32,7 @@ YouTube URL → Transcript Extraction → Text Splitting → Embeddings → FAIS
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/youtube-rag-chatbot.git
+git clone https://github.com/shgaurav1705/youtube-rag-chatbot.git
 ```
 
 ### 2. Navigate to the project directory
